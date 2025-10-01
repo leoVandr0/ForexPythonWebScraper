@@ -1,0 +1,4 @@
+- [x] Add from typing import List, Tuple
+- [x] Fix import: data_acquisition -> data_acquisation
+- [x] Remove incomplete class definition and duplicate logging setup
+- [x] Move logging setup to after imports

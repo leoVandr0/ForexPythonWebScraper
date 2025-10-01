@@ -1,0 +1,11 @@
+{
+  "data": {
+    "symbol": "DOWJONES",
+    "price": 45935.07,
+    "change": -186.21,
+    "change_percent": -0.4,
+    "is_default": false
+  },
+  "timestamp": "2025-09-25T15:53:53.869505",
+  "ttl": 300
+}

@@ -1,0 +1,9 @@
+{
+  "data": {
+    "long_percentage": 50,
+    "short_percentage": 50,
+    "is_default": false
+  },
+  "timestamp": "2025-09-25T15:53:22.542304",
+  "ttl": 900
+}

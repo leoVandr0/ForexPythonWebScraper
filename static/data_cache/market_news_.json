@@ -1,0 +1,42 @@
+{
+  "data": [
+    {
+      "text": "Federal Reserve considers interest rate adjustments",
+      "sentiment": "neutral",
+      "source": "Market News",
+      "timestamp": "2025-09-30T23:06:38.893858"
+    },
+    {
+      "text": "Stock markets show mixed performance in early trading",
+      "sentiment": "neutral",
+      "source": "Market News",
+      "timestamp": "2025-09-30T23:06:38.893887"
+    },
+    {
+      "text": "EUR/USD reaches key resistance level",
+      "sentiment": "neutral",
+      "source": "Market News",
+      "timestamp": "2025-09-30T23:06:38.893902"
+    },
+    {
+      "text": "Tech stocks lead NASDAQ gains",
+      "sentiment": "positive",
+      "source": "Market News",
+      "timestamp": "2025-09-30T23:06:38.893916"
+    },
+    {
+      "text": "Economic indicators show steady growth",
+      "sentiment": "positive",
+      "source": "Market News",
+      "timestamp": "2025-09-30T23:06:38.893930"
+    },
+    {
+      "text": "Trading volume increases across major indices",
+      "sentiment": "neutral",
+      "source": "Market News",
+      "timestamp": "2025-09-30T23:06:38.893944"
+    }
+  ],
+  "timestamp": "2025-09-30T23:06:38.893965",
+  "ttl": 300
+}

@@ -1,0 +1,11 @@
+{
+  "data": {
+    "symbol": "US50",
+    "price": 6581.25,
+    "change": -56.72,
+    "change_percent": -0.85,
+    "is_default": false
+  },
+  "timestamp": "2025-09-25T15:53:39.031908",
+  "ttl": 300
+}

@@ -1,0 +1,11 @@
+{
+  "data": {
+    "symbol": "NASDAQ",
+    "price": 22232.75,
+    "change": -265.1,
+    "change_percent": -1.18,
+    "is_default": false
+  },
+  "timestamp": "2025-09-25T15:53:36.052072",
+  "ttl": 300
+}
